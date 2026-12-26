@@ -24,4 +24,4 @@ Analisis mencakup tren harian dan mingguan, kategori produk, kanal penjualan, pr
 
 ## Catatan dan batasan
 
-Data mencakup 90 hari dan tidak cukup untuk menyimpulkan pola musiman atau tren tahunan. Data biaya, diskon, dan belanja iklan tidak tersedia sehingga analisis tidak menyimpulkan profitabilitas. Tidak tersedia ID pelanggan untuk analisis retensi. Pastikan asal-usul dataset—apakah data transaksi aktual atau data sampel/sintetis—sebelum menggunakan temuan untuk keputusan bisnis.
+Data mencakup 90 hari dan tidak cukup untuk menyimpulkan pola musiman atau tren tahunan. Data biaya, diskon, dan belanja iklan tidak tersedia sehingga analisis tidak menyimpulkan profitabilitas. Tidak tersedia ID pelanggan untuk analisis retensi. Pastikan asal-usul dataset—apakah data transaksi aktual atau data sampel/sintetis sebelum menggunakan temuan untuk keputusan bisnis.
