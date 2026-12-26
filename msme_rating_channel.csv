@@ -1,0 +1,5 @@
+sales_channel,count,mean_rating,min_rating,max_rating
+TikTok Shop,366,4.776775956284153,4.0,5.0
+Tokopedia,383,4.7511749347258485,4.0,5.0
+WhatsApp Business,360,4.734999999999999,4.0,5.0
+Shopee,391,4.720716112531969,4.0,5.0

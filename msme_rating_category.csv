@@ -1,0 +1,6 @@
+product_category,count,mean_rating,min_rating,max_rating
+Home & Living,290,4.7634482758620695,4.0,5.0
+Gadgets & Accessories,320,4.7496875,4.0,5.0
+Fashion & Apparel,290,4.74896551724138,4.0,5.0
+Beauty & Skincare,314,4.74203821656051,4.0,5.0
+Food & Beverage,286,4.723426573426574,4.0,5.0

@@ -1,0 +1,8 @@
+test,variable,group,statistic,p_value,effect_size,effect_name
+Kruskal-Wallis,total_revenue_idr,product_category,604.569582,1.58940275794909e-129,0.401719,epsilon_squared
+Kruskal-Wallis,total_revenue_idr,sales_channel,1.751764,0.625487391205316,0.0,epsilon_squared
+Kruskal-Wallis,total_revenue_idr,province,7.067387,0.4218975212594101,4.5e-05,epsilon_squared
+Chi-square,product_category,sales_channel,11.353927,0.49885510292812363,0.05023,Cramers_V
+Chi-square,product_category,province,22.859614,0.7400335869810981,0.061725,Cramers_V
+Chi-square,payment_method,province,27.461965,0.15608029982944255,0.07812,Cramers_V
+Chi-square,payment_method,sales_channel,6.941983,0.64315985536268,0.039277,Cramers_V
