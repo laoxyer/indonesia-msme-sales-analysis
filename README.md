@@ -17,7 +17,7 @@ Analisis mencakup tren harian dan mingguan, kategori produk, kanal penjualan, pr
 - `indonesia_msme_sales_dataset.csv` - dataset sumber.
 - `indonesia_msme_sales_enriched.csv` - dataset dengan kolom waktu dan kelompok nilai pesanan.
 - `msme_sales_analysis_complete.ipynb` - notebook analisis lengkap.
-- `msme_sales_analysis_brief.md` — tujuan, pertanyaan bisnis, metodologi, dan kriteria analisis.
+- `msme_sales_analysis_brief.md` - tujuan, pertanyaan bisnis, metodologi, dan kriteria analisis.
 - `msme_final_report.md` - temuan dan laporan akhir.
 - `msme_recommendations.md` - rekomendasi beserta bukti dan KPI.
 - `msme_deep_dive.md`, file CSV ringkasan, dan file PNG - analisis pendukung, hasil agregasi, serta visualisasi.
